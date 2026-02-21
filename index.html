@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bear Ninja Hunter — Revisited</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <div class="container">
+    <h2>Bear &bull; Ninja &bull; Hunter</h2>
+
+    <!-- INITIAL / PLAY AGAIN VIEW -->
+    <div id="game-section">
+
+      <ul class="rules">
+        <li>🐻 Bear <strong>eats</strong> Ninja</li>
+        <li>🥷 Ninja <strong>defeats</strong> Hunter</li>
+        <li>🏹 Hunter <strong>shoots</strong> Bear</li>
+      </ul>
+
+      <p class="prompt-text">Make your choice:</p>
+
+      <hr class="rule-top" />
+
+      <div class="btn-row">
+        <button onclick="playGame('Bear')">🐻 Bear</button>
+        <button onclick="playGame('Ninja')">🥷 Ninja</button>
+        <button onclick="playGame('Hunter')">🏹 Hunter</button>
+      </div>
+
+      <hr class="rule-bottom" />
+
+    </div>
+
+    <!-- RESULTS VIEW (hidden until a choice is made) -->
+    <div id="results-section" class="hidden">
+
+      <div class="results-box">
+        <p id="player-choice-display"></p>
+        <p id="computer-choice-display"></p>
+        <p id="outcome-display"></p>
+      </div>
+
+      <div class="win-counter">
+        <p id="win-counter-display"></p>
+      </div>
+
+      <hr class="rule-top" />
+
+      <div class="btn-row">
+        <button onclick="playAgain()">▶ Play Again</button>
+        <button class="btn-secondary" onclick="resetGame()">✖ New Session</button>
+      </div>
+
+      <hr class="rule-bottom" />
+
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
